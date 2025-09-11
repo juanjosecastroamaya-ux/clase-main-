@@ -6,7 +6,7 @@ public class Trabajo {
         int opcion;
 
         do {
-            System.out.println("\n=== MENÚ PRINCIPAL ===");
+            System.out.println("=== MENÚ PRINCIPAL ===");
             System.out.println("1. Ejemplo 1 - Hola ");
             System.out.println("2. Ejemplo 2 - Suma simple");
             System.out.println("3. Ejemplo 3 - Método auxiliar (mensaje)");
