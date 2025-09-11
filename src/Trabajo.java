@@ -6,8 +6,8 @@ public class Trabajo {
         int opcion;
 
         do {
-            System.out.println("=== MENÚ PRINCIPAL ===");
-            System.out.println("1. Ejemplo 1 - Hola");
+            System.out.println("\n=== MENÚ PRINCIPAL ===");
+            System.out.println("1. Ejemplo 1 - Hola Mundo");
             System.out.println("2. Ejemplo 2 - Suma simple");
             System.out.println("3. Ejemplo 3 - Método auxiliar (mensaje)");
             System.out.println("4. Ejemplo 4 - Método auxiliar (multiplicar)");
@@ -16,7 +16,7 @@ public class Trabajo {
             System.out.println("7. Ejemplo 7 - Controlador (Sistema)");
             System.out.println("8. Ejemplo 8 - Controlador (Menú)");
             System.out.println("9. Salir");
-            System.out.println("10. presentacion pdf");
+            System.out.print("Seleccione una opción: ");
             opcion = sc.nextInt();
 
             switch (opcion) {
@@ -47,17 +47,17 @@ public class Trabajo {
                 case 9:
                     System.out.println("Saliendo del programa...");
                     break;
-                    default:
+                default:
                     System.out.println("Opción no válida. Intente de nuevo.");
             }
-        } while (opcion != 10);
+        } while (opcion != 9);
 
         sc.close();
     }
 
 
     static void ejemplo1() {
-        System.out.println("Hola");
+        System.out.println("Hola mundo");
     }
 
 
@@ -106,5 +106,50 @@ public class Trabajo {
         Menu menu = new Menu();
         menu.mostrar();
     }
-
 }
+
+
+
+class Persona {
+    String nombre;
+    int edad;
+
+    Persona(String n, int e) {
+        nombre = n;
+        edad = e;
+    }
+
+    void presentarse() {
+        System.out.println("Soy " + nombre + " y tengo " + edad + " años.");
+    }
+}
+
+class Coche {
+    String marca;
+    int modelo;
+
+    Coche(String m, int mod) {
+        marca = m;
+        modelo = mod;
+    }
+
+    void mostrarInfo() {
+        System.out.println("Coche: " + marca + ", modelo " + modelo);
+    }
+}
+
+class Sistema {
+    void iniciar() {
+        System.out.println("Cargando sistema...");
+        System.out.println("Sistema iniciado con éxito.");
+    }
+}
+
+class Menu {
+    void mostrar() {
+        System.out.println("1. Iniciar sesión");
+        System.out.println("2. Registrarse");
+        System.out.println("3. Salir");
+    }
+}
+
